@@ -4,9 +4,9 @@ Also, inspired by seriesgraph.com, this program will display the IMDb ratings fo
 
 # Requirements
 Requires (from https://datasets.imdbws.com/):  
-title.basics.tsv  
-title.episode.tsv  
-title.ratings.tsv  
+- title.basics.tsv  
+- title.episode.tsv  
+- title.ratings.tsv  
 
 
 MUST have Netflix at 100% scale on 1080p or 125% on 4k.  
